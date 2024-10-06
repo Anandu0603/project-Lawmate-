@@ -77,15 +77,6 @@ dependencies {
     implementation("com.google.ai.client.generativeai:generativeai:0.1.2")
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
